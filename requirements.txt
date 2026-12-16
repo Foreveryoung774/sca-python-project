@@ -5,3 +5,5 @@ Werkzeug==3.1.9
 PyYAML==6.0.5
 Click==8.5.1
 Pillow==13.0.0
+python-dotenv==1.2.4
+tabulate==0.10.0
